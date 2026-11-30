@@ -20,6 +20,7 @@ def weighted_average(grades):
         total += value * coef
         coefs += coef
     return round(total / coefs, 2)
+    #return round(total / coefs, 2)
 
 
 def module_status(average):
